@@ -1,0 +1,20 @@
+{
+  "name": "trino",
+  "package": "trino",
+  "version": "1.0.0",
+  "title": "مكتبة trino — محرك Trino للغة APL",
+  "description": "محرك Trino. كلمات عربية للغة APL تلف حزمة trino.",
+  "entry": "trino_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trino"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trino"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trino"
+}
